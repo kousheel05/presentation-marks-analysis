@@ -13,7 +13,7 @@ import seaborn as sns
 import plotly.express as px
 plt.style.use("ggplot")
 
-df = pd.read_excel("presentation_marks.xlsx")
+df = pd.read_csv("Presentation-TASK - Sheet1.csv")
 df = df.iloc[1:].reset_index(drop=True)
 
 # Remove extra spaces from column names
